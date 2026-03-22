@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecetaFácil</string>
+
+    <!-- Google - reemplaza con tu web_client_id de google-services.json -->
+    <string name="default_web_client_id">TU_WEB_CLIENT_ID_AQUI.apps.googleusercontent.com</string>
+
+    <!-- Facebook - reemplaza con los datos de tu app en Meta Developers -->
+    <string name="facebook_app_id">TU_FACEBOOK_APP_ID</string>
+    <string name="facebook_client_token">TU_FACEBOOK_CLIENT_TOKEN</string>
+    <string name="fb_login_protocol_scheme">fbTU_FACEBOOK_APP_ID</string>
+</resources>
